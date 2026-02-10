@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="22" class="java.beans.XMLDecoder">
+ <object class="java.util.ArrayList">
+  <void method="add">
+   <object class="rest.model.User">
+    <void property="address">
+     <string>t</string>
+    </void>
+    <void property="email">
+     <string>t</string>
+    </void>
+    <void property="firstName">
+     <string>t</string>
+    </void>
+    <void property="lastName">
+     <string>t</string>
+    </void>
+    <void property="password">
+     <string>tijana</string>
+    </void>
+    <void property="phoneNumber">
+     <string>t</string>
+    </void>
+    <void property="username">
+     <string>tijana</string>
+    </void>
+    <void property="vehicle">
+     <object class="rest.model.Vehicle">
+      <void property="brand">
+       <string>t</string>
+      </void>
+      <void property="chassisNumber">
+       <string>f</string>
+      </void>
+      <void property="fuelType">
+       <string>f</string>
+      </void>
+      <void property="mileage">
+       <int>2222</int>
+      </void>
+      <void property="model">
+       <string>t</string>
+      </void>
+      <void property="registrationNumber">
+       <string>f</string>
+      </void>
+      <void property="yearOfManufacture">
+       <int>12</int>
+      </void>
+     </object>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="rest.model.User">
+    <void property="address">
+     <string>r</string>
+    </void>
+    <void property="email">
+     <string>r</string>
+    </void>
+    <void property="firstName">
+     <string>r</string>
+    </void>
+    <void property="lastName">
+     <string>r</string>
+    </void>
+    <void property="password">
+     <string>r</string>
+    </void>
+    <void property="phoneNumber">
+     <string>r</string>
+    </void>
+    <void property="username">
+     <string>r</string>
+    </void>
+    <void property="vehicle">
+     <object class="rest.model.Vehicle">
+      <void property="brand">
+       <string>r</string>
+      </void>
+      <void property="chassisNumber">
+       <string>3</string>
+      </void>
+      <void property="dateOfLastService">
+       <string>11.02.2002.</string>
+      </void>
+      <void property="fuelType">
+       <string>3</string>
+      </void>
+      <void property="mileage">
+       <int>12234</int>
+      </void>
+      <void property="model">
+       <string>r</string>
+      </void>
+      <void property="registrationNumber">
+       <string>3</string>
+      </void>
+      <void property="yearOfManufacture">
+       <int>2002</int>
+      </void>
+     </object>
+    </void>
+   </object>
+  </void>
+ </object>
+</java>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="22" class="java.beans.XMLDecoder">
+ <object class="java.util.ArrayList">
+  <void method="add">
+   <object class="rest.model.Appointment">
+    <void property="date">
+     <string>16/12/2025</string>
+    </void>
+    <void property="from">
+     <string>t</string>
+    </void>
+    <void property="time">
+     <string>16:45</string>
+    </void>
+    <void property="type">
+     <object class="java.lang.Enum" id="ServiceType0" method="valueOf">
+      <class>rest.model.ServiceType</class>
+      <string>REPAIR</string>
+     </object>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="rest.model.Appointment">
+    <void property="date">
+     <string>12.09.2026.</string>
+    </void>
+    <void property="from">
+     <string>t</string>
+    </void>
+    <void property="time">
+     <string>13:22</string>
+    </void>
+    <void property="type">
+     <object class="java.lang.Enum" method="valueOf">
+      <class>rest.model.ServiceType</class>
+      <string>REGULAR_SERVICE</string>
+     </object>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="rest.model.Appointment">
+    <void property="date">
+     <string>22.02.2026.</string>
+    </void>
+    <void property="from">
+     <string>t</string>
+    </void>
+    <void property="time">
+     <string>11:46</string>
+    </void>
+    <void property="type">
+     <object idref="ServiceType0"/>
+    </void>
+   </object>
+  </void>
+ </object>
+</java>
